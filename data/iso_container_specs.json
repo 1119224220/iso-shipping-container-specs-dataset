@@ -1,0 +1,71 @@
+{
+  "source_guide": "https://livnaro.cc/guides/reefer-and-open-top-container-dimensions-weight",
+  "cbm_calculator": "https://livnaro.cc/",
+  "incoterms_cost_guide": "https://quotepad.net/guides/fob-vs-cif-vs-ddp-landed-cost-example",
+  "container_count": 7,
+  "containers": [
+    {
+      "Type": "20ft Dry",
+      "External L × W × H (m)": "6.058 × 2.438 × 2.591",
+      "Internal usable L × W × H (m)": "5.898 × 2.352 × 2.393",
+      "Door or roof opening": "Door 2.340 m wide",
+      "Tare": "2,250 kg / 4,960 lb",
+      "Max payload": "28,230 kg / 62,236 lb",
+      "CBM": "33.2"
+    },
+    {
+      "Type": "20ft Reefer",
+      "External L × W × H (m)": "6.058 × 2.438 × 2.591",
+      "Internal usable L × W × H (m)": "5.456 × 2.294 × 2.273",
+      "Door or roof opening": "Door 2.290 m wide",
+      "Tare": "3,050 kg / 6,724 lb",
+      "Max payload": "27,430 kg / 60,473 lb",
+      "CBM": "28.4"
+    },
+    {
+      "Type": "40ft HC Reefer",
+      "External L × W × H (m)": "12.192 × 2.438 × 2.896",
+      "Internal usable L × W × H (m)": "11.580 × 2.294 × 2.554",
+      "Door or roof opening": "Door 2.290 m wide",
+      "Tare": "4,600 kg / 10,141 lb",
+      "Max payload": "29,400 kg / 64,816 lb",
+      "CBM": "67.8"
+    },
+    {
+      "Type": "20ft Open-Top",
+      "External L × W × H (m)": "6.058 × 2.438 × 2.591",
+      "Internal usable L × W × H (m)": "5.898 × 2.352 × 2.348",
+      "Door or roof opening": "Door 2.340 m wide; roof approx. 5.44 × 2.22 m",
+      "Tare": "2,350 kg / 5,181 lb",
+      "Max payload": "28,130 kg / 62,016 lb",
+      "CBM": "32.5"
+    },
+    {
+      "Type": "40ft Open-Top",
+      "External L × W × H (m)": "12.192 × 2.438 × 2.591",
+      "Internal usable L × W × H (m)": "12.032 × 2.352 × 2.348",
+      "Door or roof opening": "Door 2.340 m wide; roof approx. 11.57 × 2.22 m",
+      "Tare": "3,850 kg / 8,488 lb",
+      "Max payload": "26,630 kg / 58,709 lb",
+      "CBM": "66.4"
+    },
+    {
+      "Type": "20ft Flat Rack",
+      "External L × W × H (m)": "6.058 × 2.438 × 2.591",
+      "Internal usable L × W × H (m)": "5.638 × 2.228 × 2.233",
+      "Door or roof opening": "Open sides and top",
+      "Tare": "2,800 kg / 6,173 lb",
+      "Max payload": "31,200 kg / 68,784 lb",
+      "CBM": "28.0 nominal"
+    },
+    {
+      "Type": "40ft Flat Rack",
+      "External L × W × H (m)": "12.192 × 2.438 × 2.591",
+      "Internal usable L × W × H (m)": "12.080 × 2.420 × 2.103",
+      "Door or roof opening": "Open sides and top",
+      "Tare": "5,000 kg / 11,023 lb",
+      "Max payload": "40,000 kg / 88,185 lb",
+      "CBM": "61.5 nominal"
+    }
+  ]
+}
